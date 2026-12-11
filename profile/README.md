@@ -38,6 +38,10 @@ Discover, play, and build open-source applications for PixelMug. Each project be
 <td width="50%" valign="top"><a href="https://github.com/pixelmug-applications/message-board"><img src="assets/message-board.gif" alt="Animated Message Board application preview" width="100%"></a><br><strong>Message Board</strong><br>Send chat messages to a PixelMug display through a Bot.<br><a href="https://github.com/pixelmug-applications/message-board">Source</a></td>
 <td width="50%" valign="top"><a href="https://github.com/pixelmug-applications/daily-reminder"><img src="assets/daily-reminder.gif" alt="Animated Daily Reminder application preview" width="100%"></a><br><strong>Daily Reminder</strong><br>Edit today's schedule and sync it to PixelMug for a timeline and sound reminders.<br><a href="https://github.com/pixelmug-applications/daily-reminder">Source</a></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/pixelmug-applications/ha-dashboard"><img src="assets/HA-edited-compressed.gif" alt="Animated Home Assistant Dashboard application preview" width="100%"></a><br><strong>Home Assistant Dashboard</strong><br>Build and display a custom dashboard for Home Assistant.<br><a href="https://github.com/pixelmug-applications/ha-dashboard">Source</a></td>
+<td width="50%" valign="top"><img src="assets/column-spacer.svg" alt="" width="480" height="1"></td>
+</tr>
 </table>
 
 ## Creative
