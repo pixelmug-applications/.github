@@ -40,7 +40,7 @@ Discover, play, and build open-source applications for PixelMug. Each project be
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/pixelmug-applications/ha-dashboard"><img src="assets/HA-edited-compressed.gif" alt="Animated Home Assistant Dashboard application preview" width="100%"></a><br><strong>Home Assistant Dashboard</strong><br>Build and display a custom dashboard for Home Assistant.<br><a href="https://github.com/pixelmug-applications/ha-dashboard">Source</a></td>
-<td width="50%" valign="top"><img src="assets/column-spacer.svg" alt="" width="480" height="1"></td>
+<td width="50%" valign="top"><a href="https://github.com/pixelmug-applications/glukosmugg"><img src="assets/glukosmugg.gif" alt="Animated GlukosMugg preview on a real PixelMug: the glucose graph with a face and the current value, then time in range, then the weather" width="100%"></a><br><strong>GlukosMugg</strong><br>Your Dexcom glucose graph on PixelMug, with range and trend at a glance. Not a medical device.<br><a href="https://github.com/pixelmug-applications/glukosmugg">Source</a></td>
 </tr>
 </table>
 
